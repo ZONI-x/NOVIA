@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>PAGINA</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="inicio final">
+
+    <div class="contenedor">
+        <h1>
+    Para la persona que hizo que mi mundo sea mejor 👑✨
+        </h1>
+
+    <div class="fotos1">
+        <img src="fotos\9.jpg" alt="foto 1">
+    </div>
+
+        <button onclick="ir()">Next 💌</button>
+
+    <script>
+        function ir() {
+            window.location.href = "index2.html";
+        }
+
+        function crearPetalo() {
+            const petalo = document.createElement("div");
+            petalo.classList.add("petalo");
+
+            petalo.style.left = Math.random() * window.innerWidth + "px";
+            petalo.style.animationDuration = (3 + Math.random() * 5) + "s";
+
+            document.body.appendChild(petalo);
+
+            setTimeout(() => petalo.remove(), 8000);
+        }
+
+        setInterval(crearPetalo, 300);
+    </script>
+        <script>
+        function crearCorazon() {
+            const corazon = document.createElement("div");
+            corazon.classList.add("corazon");
+            corazon.innerHTML = "💖";
+
+            corazon.style.left = Math.random() * window.innerWidth + "px";
+            corazon.style.animationDuration = (3 + Math.random() * 5) + "s";
+
+            document.body.appendChild(corazon);
+
+            setTimeout(() => corazon.remove(), 8000);
+        }
+
+        setInterval(crearCorazon, 400);
+        </script>
+
+</body>
+</html>

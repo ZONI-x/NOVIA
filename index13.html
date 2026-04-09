@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Para ti 💖</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="inicio final">
+
+    <div class="contenedor">
+        <h1>
+            KATHERINE VANESA DÍAZ <br>
+            ¿QUIERES SER MI NOVIA?💘✨
+        </h1>
+
+        <div class="tenor-gif-embed" data-postid="26245769" data-share-method="host" data-aspect-ratio="1" data-width="100%"><a href="https://tenor.com/view/marriage-proposal-sloane-luther-tom-hopper-genesis-rodriguez-gif-26245769">Marriage Proposal Sloane GIF</a>from <a href="https://tenor.com/search/marriage+proposal-gifs">Marriage Proposal GIFs</a></div> <script type="text/javascript" async src="https://tenor.com/embed.js"></script>
+    </div>
+
+
+    <script>
+
+
+        function crearPetalo() {
+            const petalo = document.createElement("div");
+            petalo.classList.add("petalo");
+
+            petalo.style.left = Math.random() * window.innerWidth + "px";
+            petalo.style.animationDuration = (3 + Math.random() * 5) + "s";
+
+            document.body.appendChild(petalo);
+
+            setTimeout(() => petalo.remove(), 8000);
+        }
+
+        setInterval(crearPetalo, 300);
+    </script>
+        <script>
+        function crearCorazon() {
+            const corazon = document.createElement("div");
+            corazon.classList.add("corazon");
+            corazon.innerHTML = "💖";
+
+            corazon.style.left = Math.random() * window.innerWidth + "px";
+            corazon.style.animationDuration = (3 + Math.random() * 5) + "s";
+
+            document.body.appendChild(corazon);
+
+            setTimeout(() => corazon.remove(), 8000);
+        }
+
+        setInterval(crearCorazon, 400);
+        </script>
+
+</body>
+</html>

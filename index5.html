@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Para ti 💖</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="inicio">
+
+    <div class="contenedor">
+        <h1>
+            No quiero ser alguien que pase por tu vida sin dejar nada bueno… quiero ser esa persona que te ayude a sanar, que te cuide en tus días difíciles y que poco a poco borre las heridas que otros dejaron. Quiero darte tranquilidad, cariño sincero y un lugar donde siempre te sientas segura.💖✨
+        </h1>
+
+        <div class="tenor-gif-embed" data-postid="879455232266809634" data-share-method="host" data-aspect-ratio="1" data-width="100%"><a href="https://tenor.com/view/milk-mocha-bear-gif-879455232266809634">Milk Mocha Bear GIF</a>from <a href="https://tenor.com/search/milk+mocha+bear-gifs">Milk Mocha Bear GIFs</a></div> <script type="text/javascript" async src="https://tenor.com/embed.js"></script>
+    </div>
+
+    <button onclick="ir()">Next 💌</button>
+
+    <script>
+        function ir() {
+            window.location.href = "index6.html";
+        }
+
+        function crearPetalo() {
+            const petalo = document.createElement("div");
+            petalo.classList.add("petalo");
+
+            petalo.style.left = Math.random() * window.innerWidth + "px";
+            petalo.style.animationDuration = (3 + Math.random() * 5) + "s";
+
+            document.body.appendChild(petalo);
+
+            setTimeout(() => petalo.remove(), 8000);
+        }
+
+        setInterval(crearPetalo, 300);
+    </script>
+
+</body>
+</html>

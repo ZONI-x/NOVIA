@@ -1,0 +1,229 @@
+body {
+    position: relative;
+    z-index: 2;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background: linear-gradient(to bottom, #ffe6f0, #ffccd9);
+    font-family: Arial, sans-serif;
+    text-align: center;
+    color: #cc0066;
+}
+
+/* centrar contenido */
+/* centrar contenido SOLO en la primera página */
+body.inicio {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+/* títulos */
+h1 {
+    font-size: 45px;
+    text-shadow: 2px 2px 8px rgba(255, 102, 153, 0.5);
+    max-width: 700px;   /* 👈 esto hace que se vea centrado de verdad */
+    margin: 0 auto;
+    line-height: 1.4;
+}
+
+/* imagen */
+img {
+    margin-top: 20px;
+    width: 260px;
+    border-radius: 15px;
+    box-shadow: 0 0 15px rgba(255, 102, 153, 0.4);
+}
+
+/* botón */
+button {
+    margin-top: 25px;
+    padding: 12px 30px;
+    font-size: 18px;
+    border: none;
+    border-radius: 12px;
+    background: #ff6699;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #ff3385;
+    transform: scale(1.1);
+}
+
+/* pétalos detrás */
+.petalo {
+    position: fixed;
+    top: -50px;
+    width: 18px;
+    height: 25px;
+    background: #ff99cc;
+    border-radius: 50%;
+    transform: rotate(45deg);
+    opacity: 0.7;
+    animation: caer linear infinite;
+    z-index: 0; /* 👈 CLAVE: detrás */
+    pointer-events: none; /* 👈 no bloquea clics */
+}
+
+
+/* animación caída */
+@keyframes caer {
+    0% {
+        transform: translateY(0) translateX(0) rotate(0deg);
+    }
+    100% {
+        transform: translateY(100vh) translateX(80px) rotate(360deg);
+    }
+}
+
+/* contenedor en fila */
+body.inicio .contenedor {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start; /* 👈 lo manda a la izquierda */
+    gap: 40px;
+}
+
+/* texto a la izquierda */
+body.inicio h1 {
+    max-width: 850px;   /* más angosto = se mueve a la izquierda */
+    text-align: justify;
+    font-size: 40px;    /* 🔽 más pequeño (antes 45px) */
+    margin-right: 50px; /* separa de la imagen */
+}
+/* imagen a la derecha */
+body.inicio img {
+    width: 260px;
+}
+
+/* agrandar el gif */
+body.inicio .tenor-gif-embed {
+    width: 320px !important; /* 👈 más grande */
+    max-width: none; /* evita que se limite */
+}
+
+h1.recuerdos {
+    font-size: 50px;
+    text-shadow: 2px 2px 8px rgba(255, 102, 153, 0.5);
+    max-width: 800px;
+    margin: 0 auto;
+    line-height: 1.4;
+    margin-top: 100px;
+}
+
+/* contenedor de fotos */
+body.inicio .fotos {
+    display: flex;
+    justify-content: center;
+    gap: 30px; /* espacio entre fotos */
+    margin-top: 30px;
+}
+
+/* estilo de las fotos */
+body.inicio .fotos img {
+    width: 250px;
+    border-radius: 15px;
+    box-shadow: 0 0 15px rgba(255, 102, 153, 0.4);
+    transition: 0.3s;
+}
+
+/* efecto bonito */
+body.inicio .fotos img {
+    width: 680px; /* 🔥 más grandes */
+    border-radius: 15px;
+    box-shadow: 0 0 15px rgba(255, 102, 153, 0.4);
+    transition: 0.3s;
+}
+
+/* estilos SOLO para la página final */
+/* página final centrada en toda la pantalla */
+body.final {
+    display: flex;
+    justify-content: center;   /* centra horizontal */
+    align-items: center;       /* centra vertical */
+    height: 100vh;
+    margin: 0;
+}
+
+/* contenedor en columna */
+body.final .contenedor {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    gap: 20px; /* espacio entre texto y gif */
+    position: relative;
+    z-index: 2;
+}
+
+/* texto */
+body.final h1 {
+    text-align: center;
+    font-size: 50px;
+    margin: 0;
+}
+
+/* gif */
+body.final .tenor-gif-embed {
+    width: 320px !important;
+    margin-top: 35px;
+}
+
+body.final {
+    background: linear-gradient(135deg, #ffe6f0, #ffb6c1, #ffcce0);
+    overflow: hidden;
+    position: relative;
+    z-index: 1;
+}
+
+body.final::before {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: radial-gradient(circle, rgba(255,255,255,0.3) 0%, transparent 70%);
+    pointer-events: none;
+    z-index: 0;
+}
+
+.corazon {
+    position: fixed;
+    top: -50px;
+    color: #ff4d88;
+    font-size: 20px;
+    animation: caerCorazones linear infinite;
+    z-index: 0; /* 👈 fondo */
+    pointer-events: none;
+}
+
+@keyframes caerCorazones {
+    0% {
+        transform: translateY(0);
+        opacity: 1;
+    }
+    100% {
+        transform: translateY(100vh);
+        opacity: 0;
+    }
+}
+
+body.inicio .fotos1  {
+    margin-top: 20px;
+    text-align: center;
+}
+
+body.inicio .fotos1 img {
+    width: 250px;   /* tamaño de la foto */
+    height: auto;
+    display: block;
+    margin: 0 auto; /* centrada */
+    border-radius: 15px;
+    box-shadow: 0 0 15px rgba(255, 102, 153, 0.4);
+}

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Para ti 💖</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="inicio">
+
+    <div class="contenedor">
+        <h1>
+            Contigo aprendí que querer bonito sí es posible… que el amor no tiene que doler, sino sentirse como un lugar seguro. Y es que cuando estoy contigo, todo encaja, todo se siente bien… como si mi corazón por fin hubiera encontrado dónde quedarse.💕✨
+        </h1>
+
+        <div class="tenor-gif-embed" data-postid="10422509315970869385" data-share-method="host" data-aspect-ratio="1" data-width="100%"><a href="https://tenor.com/view/lpg-gif-10422509315970869385">Lpg GIF</a>from <a href="https://tenor.com/search/lpg-gifs">Lpg GIFs</a></div> <script type="text/javascript" async src="https://tenor.com/embed.js"></script>
+    </div>
+
+    <button onclick="ir()">Next 💌</button>
+
+    <script>
+        function ir() {
+            window.location.href = "index7.html";
+        }
+
+        function crearPetalo() {
+            const petalo = document.createElement("div");
+            petalo.classList.add("petalo");
+
+            petalo.style.left = Math.random() * window.innerWidth + "px";
+            petalo.style.animationDuration = (3 + Math.random() * 5) + "s";
+
+            document.body.appendChild(petalo);
+
+            setTimeout(() => petalo.remove(), 8000);
+        }
+
+        setInterval(crearPetalo, 300);
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Para ti 💖</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="inicio">
+
+    <div class="contenedor">
+        <h1>
+            Sin darme cuenta, te fuiste convirtiendo en alguien imprescindible para mí. Ya no imagino mis días sin hablar contigo, sin reír contigo, sin pensar en ti. Y es que lo que siento por ti no es algo pasajero… es algo que quiero cuidar, valorar y hacer crecer cada día. 💖
+        </h1>
+
+        <div class="tenor-gif-embed" data-postid="15422575992980791421" data-share-method="host" data-aspect-ratio="1.14747" data-width="100%"><a href="https://tenor.com/view/sami-en-dina-sami-dina-dina-sami-dina-en-sami-gif-15422575992980791421">Sami En Dina Sami Dina GIF</a>from <a href="https://tenor.com/search/sami+en+dina-gifs">Sami En Dina GIFs</a></div> <script type="text/javascript" async src="https://tenor.com/embed.js"></script>
+    </div>
+
+    <button onclick="ir()">Next 💌</button>
+
+    <script>
+        function ir() {
+            window.location.href = "index5.html";
+        }
+
+        function crearPetalo() {
+            const petalo = document.createElement("div");
+            petalo.classList.add("petalo");
+
+            petalo.style.left = Math.random() * window.innerWidth + "px";
+            petalo.style.animationDuration = (3 + Math.random() * 5) + "s";
+
+            document.body.appendChild(petalo);
+
+            setTimeout(() => petalo.remove(), 8000);
+        }
+
+        setInterval(crearPetalo, 300);
+    </script>
+
+</body>
+</html>

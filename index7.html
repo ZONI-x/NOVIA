@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Para ti 💖</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="inicio">
+
+    <div class="contenedor">
+        <h1>
+            Quiero seguir creando mas recuerdos contigo, quiero un futuro a tu lado. 💖
+        </h1>
+
+        <div class="tenor-gif-embed" data-postid="24382297" data-share-method="host" data-aspect-ratio="1" data-width="100%"><a href="https://tenor.com/view/couple-cats-selfie-gif-24382297">Couple Cats GIF</a>from <a href="https://tenor.com/search/couple-gifs">Couple GIFs</a></div> <script type="text/javascript" async src="https://tenor.com/embed.js"></script>
+    </div>
+
+    <button onclick="ir()">Next 💌</button>
+
+    <script>
+        function ir() {
+            window.location.href = "index8.html";
+        }
+
+        function crearPetalo() {
+            const petalo = document.createElement("div");
+            petalo.classList.add("petalo");
+
+            petalo.style.left = Math.random() * window.innerWidth + "px";
+            petalo.style.animationDuration = (3 + Math.random() * 5) + "s";
+
+            document.body.appendChild(petalo);
+
+            setTimeout(() => petalo.remove(), 8000);
+        }
+
+        setInterval(crearPetalo, 300);
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Para ti 💖</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="inicio">
+
+    <div class="contenedor">
+        <h1>
+        Cada momento contigo se vuelve especial, incluso los más simples. No sé cómo lo haces, pero logras que todo tenga más sentido y que mi mundo sea mucho mejor desde que estás tú. Y sin darme cuenta, te convertiste en la razón de muchas de mis sonrisas.💗
+        </h1>
+
+        <div class="tenor-gif-embed" data-postid="20345042" data-share-method="host" data-aspect-ratio="1.1985" data-width="100%"><a href="https://tenor.com/view/emuahh-gif-20345042">Emuahh GIF</a>from <a href="https://tenor.com/search/emuahh-gifs">Emuahh GIFs</a></div> <script type="text/javascript" async src="https://tenor.com/embed.js"></script>
+    </div>
+
+    <button onclick="ir()">Next 💌</button>
+
+    <script>
+        function ir() {
+            window.location.href = "index4.html";
+        }
+
+        function crearPetalo() {
+            const petalo = document.createElement("div");
+            petalo.classList.add("petalo");
+
+            petalo.style.left = Math.random() * window.innerWidth + "px";
+            petalo.style.animationDuration = (3 + Math.random() * 5) + "s";
+
+            document.body.appendChild(petalo);
+
+            setTimeout(() => petalo.remove(), 8000);
+        }
+
+        setInterval(crearPetalo, 300);
+    </script>
+
+</body>
+</html>

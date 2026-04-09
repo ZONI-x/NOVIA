@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Para ti 💖</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="inicio">
+
+    <div class="contenedor">
+        <h1>
+            Desde que entraste en mi vida, todo cambió de una forma que no sabía que necesitaba. 
+            Eres esa persona que me da paz, que me hace sonreír incluso en los días difíciles y 
+            con la que quiero compartir cada momento, quiero que seas parte de mi vida de verdad. 💕✨
+        </h1>
+
+        <div class="tenor-gif-embed" data-postid="3199198135359664573" data-share-method="host" data-aspect-ratio="1" data-width="100%"><a href="https://tenor.com/view/%EB%AA%A8%EC%B0%8C%EB%83%A5-gif-3199198135359664573">모찌냥 GIF</a>from <a href="https://tenor.com/search/%EB%AA%A8%EC%B0%8C%EB%83%A5-gifs">모찌냥 GIFs</a></div> <script type="text/javascript" async src="https://tenor.com/embed.js"></script>
+    </div>
+
+    <button onclick="ir()">Next 💌</button>
+
+    <script>
+        function ir() {
+            window.location.href = "index3.html";
+        }
+
+        function crearPetalo() {
+            const petalo = document.createElement("div");
+            petalo.classList.add("petalo");
+
+            petalo.style.left = Math.random() * window.innerWidth + "px";
+            petalo.style.animationDuration = (3 + Math.random() * 5) + "s";
+
+            document.body.appendChild(petalo);
+
+            setTimeout(() => petalo.remove(), 8000);
+        }
+
+        setInterval(crearPetalo, 300);
+    </script>
+
+</body>
+</html>
